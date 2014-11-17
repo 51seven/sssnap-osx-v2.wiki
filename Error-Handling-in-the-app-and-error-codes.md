@@ -5,7 +5,7 @@ NSData *data = [NSURLConnection sendSynchronousRequest:uploadRequest returningRe
   if(HTTPError != nil) {
     _screenshotURL = nil;
     // The custom error
-    NSError *abstractedError = [NSError errorWithDomain:@"de.51seven.sssnap" code:404 userInfo:nil];
+    NSError *abstractedError = [NSError errorWithDomain:@"de.51seven.sssnap" code:517 userInfo:nil];
     [self triggerNotification:abstractedError];
 }
 ```
@@ -13,7 +13,7 @@ NSData *data = [NSURLConnection sendSynchronousRequest:uploadRequest returningRe
 ##Error Domain  
 The `errorDomain` is constructed from a reverse-DNS style domain as seen in [this](http://stackoverflow.com/a/3276356/4181679) SO thread. This makes sure, that the `errorDomain` is unique and does not override any other codes.
 ```Objective-c
-[NSError errorWithDomain:@"de.51seven.sssnap" code:404 userInfo:nil];
+[NSError errorWithDomain:@"de.51seven.sssnap" code:517 userInfo:nil];
 ```
 
 ##Codes  
