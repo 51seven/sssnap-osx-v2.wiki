@@ -9,3 +9,14 @@ NSData *data = [NSURLConnection sendSynchronousRequest:uploadRequest returningRe
     [self triggerNotification:abstractedError];
 }
 ```
+
+##Error Domain  
+The `errorDomain` is constructed from a reverse-DNS style domain as seen in [this](http://stackoverflow.com/a/3276356/4181679) SO thread. This makes sure, that the `errorDomain` is unique and does not override any other codes.
+```Objective-c
+[NSError errorWithDomain:@"de.51seven.sssnap" code:404 userInfo:nil];
+```
+
+##Codes  
+This List contains all error codes used in the app with an explanation.  
+
+* `404` - This code is used when something did go wrong with the HTTP-Request. It does not tell, what exactly did go wrong but it shows that the Request was not finished properly and therefor it is likely that the retrieved screenshot URL (if any) is corrupted. 
