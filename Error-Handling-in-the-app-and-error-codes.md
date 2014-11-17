@@ -19,4 +19,4 @@ The `errorDomain` is constructed from a reverse-DNS style domain as seen in [thi
 ##Codes  
 This List contains all error codes used in the app with an explanation.  
 
-* `404 - HTTP Request Failed` - (__Critical__) This code is used when something did go wrong with the HTTP-Request. It does not tell, what exactly did go wrong but it shows that the Request was not finished properly and therefor it is likely that the retrieved screenshot URL (if any) is corrupted. 
+* `404` - (__HTTP Request Failed, Critical__) This code is used when something did go wrong with the HTTP-Request. It does not tell, what exactly did go wrong but it shows that the Request was not finished properly and therefor it is likely that the retrieved screenshot URL (if any) is corrupted. 
