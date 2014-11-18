@@ -16,7 +16,18 @@ The `errorDomain` is constructed from a reverse-DNS style domain as seen in [thi
 [NSError errorWithDomain:@"de.51seven.sssnap" code:517 userInfo:nil];
 ```
 
+##Error Code Ethics  
+In general, we follow the convention that the higher the error code number, the more important it is. However, for _sssnap_ this is slightly customised.  
+All Code below `100` are non-critical, meaning the program will be able to execute it's core functions despite these errors. In here, the higher the number, the more important the error.  
+All codes above `100` are critical, meaning the App is not able to execute properly. These codes are divided in different domains, rather similar to HTTP Error Codes.  
+
+*`3xx` - System Data Errors, covering everything where Data is not in the state as it should be (Parsing, URLs, ...)  
+*`4xx` - Network Errors, covering everything related to network requests (HTTP-Request, Auth, ...)
+
 ##Codes  
 This List contains all error codes used in the app with an explanation.  
 
-* `404` - (__HTTP Request Failed, Critical__) This code is used when something did go wrong with the HTTP-Request. It does not tell, what exactly did go wrong but it shows that the Request was not finished properly and therefor it is likely that the retrieved screenshot URL (if any) is corrupted. 
+* `050` - (__A side operation could not be finished, Mediocre__) An operation could not be finished. However, this operation does not influence the whole App and other core parts are still abled to work as they used to.  
+* `300` - (__Expected data was nil, Critical__) Core data needed by the app to work as supposed was nil, therefor some operations cannot be executed.  
+* `301` - (__Parsing HTTP-Request response failed, Critical__) There did something go wrong while parsing the HTTP-Request's data in a usable format, therefor the data most likely cannot be used properly.   
+* `404` - (__HTTP Request Failed, Critical__) This code is used when something did go wrong with the HTTP-Request. It does not tell, what exactly did go wrong but it shows that the Request was not finished properly and therefor it is likely that the retrieved screenshot URL (if any) is corrupted.  
