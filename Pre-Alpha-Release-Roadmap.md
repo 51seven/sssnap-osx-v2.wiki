@@ -6,6 +6,7 @@ This is a roadmap of things that should be implemented in the client for the Pre
 - [ ] [Fix Statusbar Icon](#icon)
 - [ ] [Possibility to update the client](#update)
 - [ ] [Size of settings window should increase with G+ Overlay](#window-size)
+- [ ] Remove secrets from Repository
 
 ####<a name="upload">Upload Progress in StatusBar</a>
 The icon in the statusbar should represent the status of the upload while an upload is ongoing.  
