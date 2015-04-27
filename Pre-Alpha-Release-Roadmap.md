@@ -2,7 +2,7 @@
 This is a roadmap of things that should be implemented in the client for the Pre-Alpha release. This is a working draft.
 
 ##ToDo
-- [ ] [Upload Progress in StatusBar](#upload)  
+- [x] [Upload ~~Progress~~ indicator in StatusBar](#upload)  
 - [ ] [Fix Statusbar Icon](#icon)
 - [ ] [Possibility to update the client](#update)
 - [ ] [Size of settings window should increase with G+ Overlay](#window-size)
